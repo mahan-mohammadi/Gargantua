@@ -1,0 +1,18 @@
+name: Linux release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y build-essential dpkg-dev ocl-icd-libopencl1
+      - run: test "${GITHUB_REF_NAME}" = "v$(cat VERSION)"
+      - run: make -j2 check
+      - run: bash packaging/package.sh
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "Wave Tracer $GITHUB_REF_NAME" --notes-file CHANGELOG.md
+        env:
+          GH_TOKEN: ${{ github.token }}

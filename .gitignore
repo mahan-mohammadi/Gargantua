@@ -1,0 +1,12 @@
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.venv/
+*.ppm
+*.pfm
+*.cache
+*.o
+*.a
+*.deb
+*.pkg.tar.*
