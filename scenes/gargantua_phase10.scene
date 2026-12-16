@@ -1,0 +1,8 @@
+# Artistic presentation: moderated relativistic frequency shift, not a calibrated observation.
+# Zero-torque thermal disk, full frequency shifts, grey atmosphere.
+camera pinhole position 0 7.5 35 look_at 0 0 0 up 0.035 1 0 vfov_deg 33 size 1920 1080
+blackhole center 0 0 0 axis 0 1 0 mass 1 spin 0.97 disk_inner -1 disk_outer 26 temp 8200 intensity 2 doppler 0.55 max_dist 160 step_scale 0.025 steps 10000 starfield 1 relativistic 1 thickness 0.012 physical_disk 1 optical_depth 1.1 color_factor 1.1 nt_disk 1 time 0 turbulence 1 synchrotron 0.025 plasma_tau 0.1 plasma_index 3 faraday 0.2 filaments 1.5 corona 0.035 ring_refine 1 galaxy 0.025
+sky 0.00003 0.00004 0.00006
+bloom 0.055
+exposure 1.5
+spp 16

@@ -1,0 +1,24 @@
+pkgname=wave-tracer
+pkgver=@VERSION@
+pkgrel=1
+pkgdesc='Relativistic ray tracing, wave optics and Gargantua Studio'
+arch=('x86_64')
+url='https://github.com/mahan-mohammadi/wave_tracer'
+license=('MIT')
+depends=('glibc' 'gcc-libs')
+makedepends=('gcc' 'make')
+optdepends=('ocl-icd: OpenCL loader' 'python: Studio' 'tk: Studio UI' 'python-pillow: image display')
+source=("wave-tracer-${pkgver}.tar.gz")
+sha256sums=('@SHA256@')
+build() {
+  cd "$srcdir/wave-tracer-$pkgver"
+  make CFLAGS='-std=c17 -O2 -Wall -Wextra -Wpedantic -fopenmp' build/wr_render build/wr_grwave
+}
+check() {
+  cd "$srcdir/wave-tracer-$pkgver"
+  make CFLAGS='-std=c17 -O2 -Wall -Wextra -Wpedantic -fopenmp' check
+}
+package() {
+  cd "$srcdir/wave-tracer-$pkgver"
+  make DESTDIR="$pkgdir" PREFIX=/usr install
+}

@@ -1,0 +1,7 @@
+camera pinhole position 0 2.6 24 look_at 0 0 0 up 0.08 1 0 vfov_deg 42 size 640 360
+
+blackhole center 0 0 0 axis 0 1 0 mass 1.0 spin 0.94 disk_inner 2.3 disk_outer 14.5 temp 6200 intensity 3.4 doppler 0.55 max_dist 140 step_scale 0.045 steps 4000 starfield 1
+sky 0.002 0.003 0.006
+bloom 0.45
+exposure 1.15
+spp 8

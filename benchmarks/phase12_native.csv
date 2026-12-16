@@ -1,0 +1,2 @@
+threads,baseline_s,candidate_s,speedup,hdr_identical
+4,1.7119065469998986,1.3415144389998659,1.276099978674974,True

@@ -1,0 +1,3 @@
+width,height,integrator,band,frequency_samples,spp,threads,render_seconds,wall_seconds,hdr_sha256
+1920,1080,RK4,radio,8,1,4,57.5,57.67,c685ad58e39755603cd5b1a31eb55968d4daaaa0f132227db88114df5252120c
+3840,2160,RK45,radio,8,1,4,171.7,172.56,6faea3681b7842c0678d04186a4df7f997df22f7db8e8cebce543b2677ae867c

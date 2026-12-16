@@ -1,0 +1,7 @@
+# Lengths in geometrized units. Exact Kerr null Hamiltonian, thin thermal disk.
+camera pinhole position 0 4 30 look_at 0 0 0 up 0.05 1 0 vfov_deg 36 size 960 540
+blackhole center 0 0 0 axis 0 1 0 mass 1 spin 0.94 disk_inner -1 disk_outer 15 temp 8500 intensity 1.7 doppler 1 max_dist 160 step_scale 0.045 steps 6000 starfield 1 relativistic 1
+sky 0.0004 0.0006 0.0012
+bloom 0.14
+exposure 0.85
+spp 8

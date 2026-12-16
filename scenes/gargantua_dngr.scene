@@ -1,0 +1,7 @@
+# Cinematic artistic preset; set doppler 1 for unmodified relativistic shifts.
+camera pinhole position 0 1.7 35 look_at 0 0 0 up 0.008 1 0 vfov_deg 36 size 1920 1080
+blackhole center 0 0 0 axis 0 1 0 mass 1 spin 0.97 disk_inner -1 disk_outer 26 temp 7800 intensity 1.8 doppler 0.12 max_dist 160 step_scale 0.025 steps 10000 starfield 0 relativistic 1 thickness 0.011
+sky 0.00003 0.00004 0.00006
+bloom 0.12
+exposure 0.28
+spp 16
