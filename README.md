@@ -1,4 +1,4 @@
-# Wave Tracer
+# Gargantua Studio
 
 **Relativistic ray tracing, spectral wave optics and an interactive GPU-powered black hole studio.**
 
