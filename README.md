@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/mahan-mohammadi/wave_tracer/actions/workflows/ci.yml/badge.svg)](https://github.com/mahan-mohammadi/wave_tracer/actions/workflows/ci.yml) ![Language](https://img.shields.io/badge/C-C17-555555) ![Compute](https://img.shields.io/badge/compute-OpenCL%201.2-467d43) ![License](https://img.shields.io/badge/license-MIT-blue)
 
-![Gargantua-inspired black hole rendered by Wave Tracer](renders/gargantua_v4.png)
+![Gargantua-inspired black hole rendered by Wave Tracer](blackhole.png)
 
 Wave Tracer is a Linux-first research rendering engine combining a conventional spectral path tracer, coherent optical experiments and Kerr-spacetime ray tracing. Gargantua Studio provides a desktop interface to explore a cinematic black hole with progressive GPU rendering. The gallery below contains actual renderer outputs and a screenshot of the desktop application, not AI-generated illustrations.
 
